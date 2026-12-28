@@ -19,7 +19,7 @@ A simple and beautiful Random Quote Generator built using HTML, CSS and JavaScri
 
 ## Live Demo
 
-[Open Random Quote Generator](YOUR_GITHUB_PAGES_LINK)
+[Open Random Quote Generator](https://princevijay321.github.io/CodeAlpha_RandomQuoteGenerator/)
 
 ## Project Structure
 
