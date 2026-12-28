@@ -1,0 +1,38 @@
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 65px;
+    background-color: #101a35;
+    color: #ffffff;
+    border-bottom: 1px solid #343c5c;
+}
+.header h1{
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.header h1 span{
+    color: #a855f7;
+}
+.header p {
+    color: #d8c5ff;
+    font-size: 20px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px){
+    .header{
+        flex-direction: column;
+        gap : 10px;
+        padding: 20px;
+
+    }
+    .header h1 {
+        font-size: 30px;
+    }
+    .header p {
+         font-size: 15px;
+    }
+}

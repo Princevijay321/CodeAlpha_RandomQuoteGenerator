@@ -1,0 +1,78 @@
+.button-container{
+    margin-top: 30px;
+}
+#new-quote-btn{
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #a855f7, #7c3aed);
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s erase;
+}
+ #new-quote-btn:hover {
+    transform: translate(-3px);
+    box-shadow: 0 6px 20px rgb(168, 85, 247, 0.4);
+ }
+ #new-quote-btn:active {
+    transform: scale(0.96);
+ }
+ 
+ #copy-quote-btn{
+ padding: 14px 25px;
+ margin-left: 10px;
+ background: transparent;
+ color: white;
+
+ border: 1px solid #a855f7;
+ border-radius: 30px;
+ font-size: 16px;
+ cursor: pointer;
+ 
+ transition: all 0.3s ease;
+}
+#copy-quote-btn:hover{
+    background: #a855f7;
+    transform: translate(-3px);
+}
+
+@media(max-width: 600px){
+    #copy-quote-btn {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}
+
+/* Share Quote Button */
+
+#share-quote-btn {
+    padding: 14px 25px;
+    margin-left: 10px;
+
+    background: transparent;
+    color: white;
+
+    border: 1px solid #a855f7;
+    border-radius: 30px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+#share-quote-btn:hover {
+    background: #a855f7;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 600px) {
+    #share-quote-btn {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}
